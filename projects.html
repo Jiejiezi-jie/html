@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>实践项目 - 医路赞歌实践队</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>医路赞歌实践队</h1>
+            </div>
+            <button class="hamburger" aria-label="菜单">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="achievements.html">支教成果</a></li>
+                <li><a href="resources.html">支教资源</a></li>
+                <li><a href="members.html">成员介绍</a></li>
+                <li><a href="locations.html">实践地对接</a></li>
+                <li><a href="projects.html">实践项目</a></li>
+                <li><a href="projects.html">活动报名</a></li>
+                <li><a href="members.html">志愿者招募</a></li>
+                <li><a href="resources.html">支持我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>实践项目</h1>
+            <p>深入了解我们的各类实践活动与项目详情</p>
+        </section>
+
+        <section class="projects-content">
+            <div class="container">
+                <div class="project-categories">
+                    <div class="project-category">
+                        <h2>教育类项目</h2>
+                        <div class="project-cards">
+                            <div class="project-card">
+                                <div class="project-icon">🎓</div>
+                                <h3>“健康小课堂”教育项目</h3>
+                                <p>面向中小学生开展卫生健康知识教育，培养健康生活习惯，通过互动游戏和实验等方式增强学生的健康意识。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 2023年6月-8月</p>
+                                    <p><strong>服务对象:</strong> 3-9年级学生</p>
+                                    <p><strong>项目成果:</strong> 覆盖5所学校，受益学生500余人</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                            
+                            <div class="project-card">
+                                <div class="project-icon">📖</div>
+                                <h3>医学科普进校园</h3>
+                                <p>将医学知识带入校园，通过生动有趣的讲解和演示，让学生了解人体构造、疾病预防等基础医学知识。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 长期进行</p>
+                                    <p><strong>服务对象:</strong> 小学、初中学生</p>
+                                    <p><strong>项目成果:</strong> 已走进10余所学校</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-category">
+                        <h2>医疗服务类项目</h2>
+                        <div class="project-cards">
+                            <div class="project-card">
+                                <div class="project-icon">🏥</div>
+                                <h3>“白衣天使”义诊行动</h3>
+                                <p>组织专业医疗团队深入基层，为居民提供免费体检、健康咨询和初步诊疗服务，普及医疗常识。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 每年寒暑假</p>
+                                    <p><strong>服务对象:</strong> 基层居民</p>
+                                    <p><strong>项目成果:</strong> 服务人数超2000人次</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                            
+                            <div class="project-card">
+                                <div class="project-icon">💊</div>
+                                <h3>合理用药宣传活动</h3>
+                                <p>向居民普及用药知识，纠正不合理用药行为，提高公众用药安全意识。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 长期进行</p>
+                                    <p><strong>服务对象:</strong> 社区居民</p>
+                                    <p><strong>项目成果:</strong> 发放资料3000余份</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-category">
+                        <h2>心理健康类项目</h2>
+                        <div class="project-cards">
+                            <div class="project-card">
+                                <div class="project-icon">💝</div>
+                                <h3>“心灵守护”心理关怀计划</h3>
+                                <p>关注特殊群体心理健康，提供心理咨询和支持服务，开展心理健康教育活动。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 长期进行</p>
+                                    <p><strong>服务对象:</strong> 留守儿童、老人等</p>
+                                    <p><strong>项目成果:</strong> 帮助100多名需要心理支持的人</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                            
+                            <div class="project-card">
+                                <div class="project-icon">🧠</div>
+                                <h3>青少年心理健康教育</h3>
+                                <p>通过讲座、工作坊等形式，帮助青少年建立积极心态，提升心理素质。</p>
+                                <div class="project-details">
+                                    <p><strong>项目周期:</strong> 季度活动</p>
+                                    <p><strong>服务对象:</strong> 青少年群体</p>
+                                    <p><strong>项目成果:</strong> 开展活动20余场</p>
+                                </div>
+                                <button class="project-btn" onclick="openInNewWindow('project-detail.html')">查看详情</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-timeline">
+                        <h2>项目发展历程</h2>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h3>2020年</h3>
+                                    <p>医路赞歌实践队成立，首次开展暑期支教活动</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h3>2021年</h3>
+                                    <p>扩大服务范围，新增医疗服务项目</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h3>2022年</h3>
+                                    <p>启动线上教育项目，开发网课资源</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h3>2023年</h3>
+                                    <p>形成完整的教育+医疗+心理服务体系</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 医路赞歌实践队. 版权所有.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

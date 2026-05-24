@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>医路赞歌实践队 - 首页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>医路赞歌实践队</h1>
+            </div>
+            <button class="hamburger" aria-label="菜单">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="achievements.html" target="_blank">支教成果</a></li>
+                <li><a href="resources.html" target="_blank">支教资源</a></li>
+                <li><a href="members.html" target="_blank">成员介绍</a></li>
+                <li><a href="locations.html" target="_blank">实践地对接</a></li>
+                <li><a href="projects.html" target="_blank">实践项目</a></li>
+                <li><a href="projects.html">活动报名</a></li>
+                <li><a href="members.html">志愿者招募</a></li>
+                <li><a href="resources.html">支持我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-carousel" id="heroCarousel">
+                <div class="slide active" style="background-image: url('https://picsum.photos/id/1011/1600/900');"></div>
+                <div class="slide" style="background-image: url('https://picsum.photos/id/1015/1600/900');"></div>
+                <div class="slide" style="background-image: url('https://picsum.photos/id/1025/1600/900');"></div>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-control prev" id="carouselPrev" aria-label="上一张">‹</button>
+                <button class="carousel-control next" id="carouselNext" aria-label="下一张">›</button>
+            </div>
+            <div class="hero-content">
+                <h2>医路赞歌实践队</h2>
+                <p>用医学知识点亮希望，用爱心传递温暖</p>
+                <button class="cta-button" onclick="scrollToSection('about')">了解更多</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-content">
+                <div class="about-header">
+                    <h2>关于我们</h2>
+                    <p>医路赞歌实践队是一支致力于医学教育推广和社会服务的大学生实践团队。我们把专业知识带到偏远地区，以关爱与陪伴点亮每一个生命。</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>我们的使命</h3>
+                        <p>通过支教、健康讲座、义诊和心理关怀，帮助偏远地区居民获得医学知识与健康服务，让医学变得更贴近生活。</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>我们的愿景</h3>
+                        <p>成为联系医学专业与社会需求的桥梁，推动健康教育普及，帮助更多弱势群体建立科学健康意识。</p>
+                    </div>
+                </div>
+
+                <div class="about-highlights">
+                    <div class="about-point">
+                        <span>✔</span>
+                        <div>
+                            <h4>亲和式支教</h4>
+                            <p>用易懂的方式讲授医学知识，让孩子们更愿意听、记得住。</p>
+                        </div>
+                    </div>
+                    <div class="about-point">
+                        <span>✔</span>
+                        <div>
+                            <h4>健康生活倡导</h4>
+                            <p>推广健康习惯与疾病预防，让社区居民受益终身。</p>
+                        </div>
+                    </div>
+                    <div class="about-point">
+                        <span>✔</span>
+                        <div>
+                            <h4>医疗服务保障</h4>
+                            <p>结合义诊与健康咨询，搭建线下医疗支持与线上资源共享。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="feature-card">
+                    <h3>支教成果</h3>
+                    <p>查看我们的支教活动成果和影响</p>
+                    <a href="achievements.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>支教资源</h3>
+                    <p>获取我们的在线课程和教学资源</p>
+                    <a href="resources.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>成员介绍</h3>
+                    <p>认识我们优秀的团队成员</p>
+                    <a href="members.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>实践地对接</h3>
+                    <p>了解我们合作的实践地点</p>
+                    <a href="locations.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>实践项目</h3>
+                    <p>探索我们的各类实践项目</p>
+                    <a href="projects.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>活动报名</h3>
+                    <p>了解近期支教活动，加入我们一起实践与成长。</p>
+                    <a href="projects.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>志愿者招募</h3>
+                    <p>如果你热爱医学与公益，欢迎加入我们的志愿者团队。</p>
+                    <a href="members.html" target="_blank">查看详情</a>
+                </div>
+                <div class="feature-card">
+                    <h3>支持我们</h3>
+                    <p>了解捐助、合作与支持方式，共同推动医疗教育发展。</p>
+                    <a href="resources.html" target="_blank">查看详情</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 医路赞歌实践队. 版权所有.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

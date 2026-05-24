@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>支教资源 - 医路赞歌实践队</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>医路赞歌实践队</h1>
+            </div>
+            <button class="hamburger" aria-label="菜单">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="achievements.html">支教成果</a></li>
+                <li><a href="resources.html">支教资源</a></li>
+                <li><a href="members.html">成员介绍</a></li>
+                <li><a href="locations.html">实践地对接</a></li>
+                <li><a href="projects.html">实践项目</a></li>
+                <li><a href="projects.html">活动报名</a></li>
+                <li><a href="members.html">志愿者招募</a></li>
+                <li><a href="resources.html">支持我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>支教网课资源</h1>
+                <p>为您提供丰富的医学教育资源和在线课程</p>
+            </div>
+        </section>
+
+        <section class="resources-section">
+            <div class="container">
+                <div class="resource-filters">
+                    <h2>资源分类</h2>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">全部</button>
+                        <button class="filter-btn" data-filter="medical">医学科普</button>
+                        <button class="filter-btn" data-filter="health">健康教育</button>
+                        <button class="filter-btn" data-filter="teaching">教学视频</button>
+                    </div>
+                </div>
+
+                <div class="resources-grid">
+                    <div class="resource-card" data-category="medical">
+                        <div class="resource-icon">🩺</div>
+                        <h3>基础医学知识讲座</h3>
+                        <p>涵盖人体解剖学、生理学等基础医学知识，适合初学者学习</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 45分钟</span>
+                            <span class="level">难度: 初级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+
+                    <div class="resource-card" data-category="health">
+                        <div class="resource-icon">❤️</div>
+                        <h3>常见疾病预防指南</h3>
+                        <p>介绍常见疾病的预防方法和健康管理技巧</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 30分钟</span>
+                            <span class="level">难度: 初级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+
+                    <div class="resource-card" data-category="teaching">
+                        <div class="resource-icon">📚</div>
+                        <h3>急救技能实操课</h3>
+                        <p>教授心肺复苏、止血包扎等实用急救技能</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 60分钟</span>
+                            <span class="level">难度: 中级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+
+                    <div class="resource-card" data-category="medical">
+                        <div class="resource-icon">💊</div>
+                        <h3>合理用药指导</h3>
+                        <p>讲解常用药物的正确使用方法和注意事项</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 40分钟</span>
+                            <span class="level">难度: 初级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+
+                    <div class="resource-card" data-category="health">
+                        <div class="resource-icon">🥗</div>
+                        <h3>营养与健康</h3>
+                        <p>探讨饮食营养与身体健康的关系</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 35分钟</span>
+                            <span class="level">难度: 初级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+
+                    <div class="resource-card" data-category="teaching">
+                        <div class="resource-icon">🧠</div>
+                        <h3>心理健康教育</h3>
+                        <p>关注青少年心理健康，提供心理调适方法</p>
+                        <div class="resource-meta">
+                            <span class="duration">时长: 50分钟</span>
+                            <span class="level">难度: 中级</span>
+                        </div>
+                        <button class="resource-btn" onclick="openInNewWindow('resource-detail.html')">观看课程</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 医路赞歌实践队. 版权所有.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 资源筛选功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const resourceCards = document.querySelectorAll('.resource-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // 移除所有按钮的激活状态
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // 添加当前按钮的激活状态
+                    button.classList.add('active');
+                    
+                    const filter = button.getAttribute('data-filter');
+                    
+                    resourceCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
